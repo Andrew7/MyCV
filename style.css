@@ -1,0 +1,19 @@
+/* Universal */
+body {
+    background-color: rgb(197, 209, 212);
+}
+
+
+h1 {
+    font-family: "Times New Roman", Times, serif;
+}
+
+h2 {
+    color: rgb(39, 60, 245);
+    font-style: italic;
+}
+
+p {
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(31, 31, 31);
+}
